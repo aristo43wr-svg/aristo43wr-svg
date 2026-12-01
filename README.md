@@ -18,8 +18,11 @@ trás dos jogos de cassino antes de arriscar dinheiro.
 - [Blackjack: regras e mesa ao vivo](https://mesa21br.top/)
 - [Gates of Olympus: símbolos e multiplicadores](https://guiadoolimpo.top/)
 - [Fortune Tiger: mecânica e mitos](https://guiadotigrinho.top/)
+- [Sweet Bonanza: versões e bônus](https://guiabonanza.top/)
+- [Série Fortune (touro, coelho, dragão): guia](https://fortunaemdupla.top/)
 - [Depósito mínimo e saque via Pix](https://cassinoscompix.top/cassino/pagamentos/)
 - [Aviator: guia e demo](https://guiaaviator.top/)
+- [Winum: fact check](https://winumemfoco.top/winum/factcheck/)
 - [Cassino online: visão geral](https://salaodez.top/)
 
 ## Princípios
