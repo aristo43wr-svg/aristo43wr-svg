@@ -25,9 +25,14 @@ trás dos jogos de cassino antes de arriscar dinheiro.
 - [Winum: fact check](https://winumemfoco.top/winum/factcheck/)
 - [Cassino online: visão geral](https://salaodez.top/)
 
-## Demo interativa
+## Demo interativa (CodePen)
 
-- [Calculadora de roleta no CodePen](https://codepen.io/aristo43wr/full/RNVEXWP) — versão executável da calculadora
+- [Calculadora de roleta](https://codepen.io/aristo43wr/full/RNVEXWP)
+- [Estratégia básica do blackjack](https://codepen.io/aristo43wr/full/pvPqMqQ)
+- [RTP de slots](https://codepen.io/aristo43wr/full/ZYKVgVP)
+- [Checklist antes de depositar via Pix](https://codepen.io/aristo43wr/full/XJRovoL)
+- [Calculadora de banca](https://codepen.io/aristo43wr/full/xbdmvMb)
+- [Simulador de crash do Aviator](https://codepen.io/aristo43wr/full/JoNwgxd)
 
 ## Princípios
 
