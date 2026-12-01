@@ -1,0 +1,31 @@
+# Ferramentas de cassino (PT-BR)
+
+Ferramentas pequenas, sem dependências e sem conta, para entender a matemática por
+trás dos jogos de cassino antes de arriscar dinheiro.
+
+| Ferramenta | O que faz |
+|---|---|
+| [Calculadora de roleta](https://github.com/aristo43wr-svg/roleta-calculator) | Probabilidade real, pagamento e vantagem da casa por tipo de aposta |
+| [Estratégia básica do blackjack](https://github.com/aristo43wr-svg/blackjack-strategy) | Hit, stand, double e split para cada mão |
+| [Tabela de RTP de slots](https://github.com/aristo43wr-svg/slots-rtp-table) | Retorno ao jogador e volatilidade, com calculadora de retorno esperado |
+| [Checklist antes de depositar via Pix](https://github.com/aristo43wr-svg/pix-casino-checklist) | Dez verificações objetivas antes do primeiro depósito |
+| [Calculadora de banca](https://github.com/aristo43wr-svg/bankroll-calculator) | Quantos giros a banca aguenta e aposta proporcional |
+| [Simulador de crash do Aviator](https://github.com/aristo43wr-svg/aviator-crash-simulator) | Curva de multiplicador em demo, com créditos fictícios |
+
+## Guias que acompanham as ferramentas
+
+- [Roleta online: regras e apostas](https://mesaderoleta.top/)
+- [Blackjack: regras e mesa ao vivo](https://mesa21br.top/)
+- [Gates of Olympus: símbolos e multiplicadores](https://guiadoolimpo.top/)
+- [Fortune Tiger: mecânica e mitos](https://guiadotigrinho.top/)
+- [Depósito mínimo e saque via Pix](https://cassinoscompix.top/cassino/pagamentos/)
+- [Aviator: guia e demo](https://guiaaviator.top/)
+- [Cassino online: visão geral](https://salaodez.top/)
+
+## Princípios
+
+- **Nada de previsão.** Nenhuma ferramenta aqui promete ganho — só mostra a matemática.
+- **Sem rede.** Todo o cálculo roda no navegador; nada é enviado a servidor.
+- **Código aberto (MIT).** Use, copie e adapte.
+
+Não é conteúdo oficial de nenhum provedor. Jogue com responsabilidade — 18+.
