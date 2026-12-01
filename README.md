@@ -25,6 +25,10 @@ trás dos jogos de cassino antes de arriscar dinheiro.
 - [Winum: fact check](https://winumemfoco.top/winum/factcheck/)
 - [Cassino online: visão geral](https://salaodez.top/)
 
+## Demo interativa
+
+- [Calculadora de roleta no CodePen](https://codepen.io/aristo43wr/full/RNVEXWP) — versão executável da calculadora
+
 ## Princípios
 
 - **Nada de previsão.** Nenhuma ferramenta aqui promete ganho — só mostra a matemática.
