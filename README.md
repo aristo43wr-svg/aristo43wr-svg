@@ -11,6 +11,10 @@ trás dos jogos de cassino antes de arriscar dinheiro.
 | [Checklist antes de depositar via Pix](https://github.com/aristo43wr-svg/pix-casino-checklist) | Dez verificações objetivas antes do primeiro depósito |
 | [Calculadora de banca](https://github.com/aristo43wr-svg/bankroll-calculator) | Quantos giros a banca aguenta e aposta proporcional |
 | [Simulador de crash do Aviator](https://github.com/aristo43wr-svg/aviator-crash-simulator) | Curva de multiplicador em demo, com créditos fictícios |
+| [Sweet Bonanza: RTP e versões](https://github.com/aristo43wr-svg/sweet-bonanza-rtp) | Comparativo das quatro versões com calculadora de retorno |
+| [Série Fortune comparada](https://github.com/aristo43wr-svg/fortune-series-guide) | Ox, Rabbit, Tiger e Dragon por RTP e volatilidade |
+| [Verificador de afirmações](https://github.com/aristo43wr-svg/casino-claim-checker) | Checklist que separa fato verificável de publicidade |
+| [Comparar cassinos em 10 minutos](https://github.com/aristo43wr-svg/casino-comparison-guide) | Sete critérios objetivos, com nota final |
 
 ## Guias que acompanham as ferramentas
 
